@@ -1,0 +1,7 @@
+{
+  "name": "Tonus-AI_mycopy",
+  "description": "A real-time emotion visualization and mental wealth tracking application powered by Gemini.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
